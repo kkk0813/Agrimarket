@@ -1,0 +1,32 @@
+# User-uploaded images (runtime content, not source code)
+src/pictures/product/
+src/pictures/profilesimage/
+src/pictures/promotion_banner/
+src/pictures/vendors/
+
+# Database credentials / connection files
+src/classes/Database.php
+src/login-system-main/connect/connection.php
+src/login-system-main/login-data.sql
+
+# PHPMailer (should be managed via Composer instead)
+src/Mail/
+src/PHPMailer-master/
+src/login-system-main/Mail/
+
+# Composer artifacts (if you migrate to Composer)
+src/vendor/
+src/omposer.lock
+
+# XAMPP / local environment
+*.log
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.vscode/
+.idea/
+*.swp
